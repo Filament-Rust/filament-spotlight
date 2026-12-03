@@ -1,0 +1,10 @@
+[package]
+name = "filament-spotlight"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.99"
+description = "A command palette for panel pages. Unofficial Filament Rust plugin."
+repository = "https://github.com/Filament-Rust/filament-spotlight"
+
+[dependencies]
